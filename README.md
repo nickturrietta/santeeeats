@@ -7,6 +7,7 @@ A single-page static guide to 15 local restaurants in Santee, CA 92071, with sea
 - `public/index.html` — page markup and all 15 restaurant cards
 - `public/styles.css` — responsive styles
 - `public/app.js` — progressive-enhancement search and cuisine filters (the page is complete without JS)
+- `public/images/santee-hero.jpg` — hero background photo (credit in the footer; CC BY-SA 4.0 via Wikimedia Commons)
 
 ## Preview locally
 

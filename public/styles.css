@@ -64,10 +64,14 @@ a:hover { color: var(--terracotta); }
 .hero {
   position: relative;
   overflow: hidden;
-  background:
-    radial-gradient(900px 500px at 85% -10%, rgba(242, 176, 74, 0.5), transparent 60%),
-    radial-gradient(700px 420px at -5% 20%, rgba(224, 122, 47, 0.28), transparent 60%),
-    linear-gradient(135deg, #2a1f19 0%, #3b261b 55%, #5a2e1a 100%);
+  background-color: #2a1f19;
+  background-image:
+    radial-gradient(900px 500px at 85% -10%, rgba(242, 176, 74, 0.28), transparent 60%),
+    linear-gradient(180deg, rgba(24, 16, 11, 0.82) 0%, rgba(24, 16, 11, 0.72) 55%, rgba(24, 16, 11, 0.78) 100%),
+    url("images/santee-hero.jpg");
+  background-size: auto, auto, cover;
+  background-position: center, center, center 42%;
+  background-repeat: no-repeat;
   color: #fff7ea;
   padding: 4.5rem 1.25rem 5.5rem;
 }
@@ -431,6 +435,15 @@ a:hover { color: var(--terracotta); }
 }
 .footer a { color: #ffd699; font-weight: 600; }
 .footer a:hover { color: #fff; }
+.footer .photo-credit {
+  font-size: 0.78rem;
+  color: #bfae99;
+  margin: 1rem 0 0.8rem;
+  padding-top: 0.9rem;
+  border-top: 1px solid rgba(234, 219, 200, 0.18);
+}
+.footer .photo-credit a { color: #d9c3a3; font-weight: 500; text-decoration: underline; text-underline-offset: 2px; }
+.footer .photo-credit a:hover { color: #fff; }
 
 @media (max-width: 640px) {
   .hero { padding: 3.25rem 1rem 4.75rem; }
